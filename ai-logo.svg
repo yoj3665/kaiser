@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:blue;stop-opacity:1" /><stop offset="100%" style="stop-color:purple;stop-opacity:1" /></linearGradient></defs><path fill="url(#grad1)" d="M50 1 C78.8 1 99 21.2 99 50 C99 78.8 78.8 99 50 99 C21.2 99 1 78.8 1 50 C1 21.2 21.2 1 50 1 Z" /><path fill="none" stroke="white" stroke-width="3" d="M20 30 L40 50 L20 70 L60 50 L40 30 L60 70" stroke-dasharray="5,5" /></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+    <defs>
+        <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:rgb(30,144,255);stop-opacity:1" />
+            <stop offset="100%" style="stop-color:rgb(255,69,0);stop-opacity:1" />
+        </linearGradient>
+    </defs>
+    <g fill="url(#grad1)">
+        <path d="M100,15 L130,85 H70 Z" />
+        <circle cx="60" cy="60" r="5" />
+        <circle cx="140" cy="60" r="5" />
+        <circle cx="100" cy="150" r="5" />
+        <line x1="60" y1="60" x2="100" y2="150" stroke="white" stroke-width="2" />
+        <line x1="140" y1="60" x2="100" y2="150" stroke="white" stroke-width="2" />
+    </g>
+</svg>
